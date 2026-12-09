@@ -1,0 +1,7 @@
+node_modules/
+.vercel/
+.firebase/
+.env*
+*-debug.log
+*serviceAccount*.json
+supabase/.temp/
