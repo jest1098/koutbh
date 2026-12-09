@@ -1,0 +1,3 @@
+project_id = "kout-bahrain"
+[functions.game]
+verify_jwt = false
